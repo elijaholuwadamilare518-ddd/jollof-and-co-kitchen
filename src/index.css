@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* LIGHT MODE */
+:root {
+  --background: #FFF7ED;
+  --surface: #FFFFFF;
+  --text: #1F2937;
+  --heading-color: #14532D;
+  --primary: #14532D;
+  --accent: #F97316;
+  --border: #E5E7EB;
+
+  --code-bg: #f4f3ec;
+  --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px;
+
+  --sans: "Inter", sans-serif;
+  --heading-font: "Playfair Display", serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --background: #111827;
+  --surface: #1F2937;
+  --text: #F9FAFB;
+  --heading-color: #86EFAC;
+  --primary: #22C55E;
+  --accent: #FB923C;
+  --border: #374151;
+
+  --code-bg: #1f2937;
+  --shadow: rgba(0, 0, 0, 0.4) 0 10px 15px -3px;
+}
+
+/* GENERAL STYLING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  background-color: var(--background);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  border-inline: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background-color: var(--background);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--heading-font);
+  color: var(--heading-color);
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+

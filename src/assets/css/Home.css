@@ -1,0 +1,520 @@
+/* =====================================
+   GENERAL HOMEPAGE STYLING
+===================================== */
+
+.home-page {
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "Inter", sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.home-page * {
+    box-sizing: border-box;
+}
+
+.home-page h1,
+.home-page h2,
+.home-page h3,
+.home-page h4 {
+    color: var(--heading-color);
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.chat-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 24px;
+    background-color: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.chat-button:hover {
+    background-color: #1da851;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.25);
+}
+
+.hero-section {
+    min-height: 570px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background-color: #14532d;
+    color: #fff7ed;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 580px;
+}
+
+.hero-subtitle {
+    color: #fb923c;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: #fff7ed;
+    font-size: clamp(38px, 5vw, 64px);
+    font-family: "Playfair Display", serif;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    color: #fb923c;
+}
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+    color: #f3f4f6;
+    margin-bottom: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #f97316;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #ea580c;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 2px solid #fff7ed;
+    color: #fff7ed;
+}
+
+.secondary-btn:hover {
+    background-color: #fff7ed;
+    color: #14532d;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 520px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading>p,
+.hours-section>div:first-child>p {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2,
+.hours-section h2 {
+    color: var(--heading-color);
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 12px 0;
+}
+
+.section-heading>span {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   FEATURED DISHES
+===================================== */
+
+.featured-section {
+    padding: 85px 8%;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.food-card {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 22px;
+}
+
+.food-info h3 {
+    color: var(--heading-color);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.food-info>p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+}
+
+.food-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.food-bottom strong {
+    color: var(--accent);
+    font-size: 18px;
+}
+
+.food-bottom a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.why-section {
+    background-color: var(--section-background, #fef0df);
+    padding: 85px 8%;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.why-card {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+}
+
+.why-card>span {
+    font-size: 40px;
+}
+
+.why-card h3 {
+    color: var(--heading-color);
+    margin: 18px 0 12px;
+}
+
+.why-card p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* =====================================
+   OPENING HOURS
+===================================== */
+
+.hours-section {
+    padding: 85px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hours-section>div:first-child {
+    max-width: 500px;
+}
+
+.hours-section>div:first-child>span {
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.hours-card {
+    background-color: #14532d;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 430px;
+}
+
+.hours-card h3 {
+    color: #fb923c;
+    margin-bottom: 25px;
+    font-size: 23px;
+}
+
+.hours-card p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 15px 0;
+    font-size: 14px;
+    color: white;
+}
+
+.hours-card p:last-child {
+    border-bottom: none;
+}
+
+/* =====================================
+   TESTIMONIALS
+===================================== */
+
+.testimonial-section {
+    background-color: var(--section-background, #fef0df);
+    padding: 85px 8%;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.testimonial-card {
+    background-color: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.stars {
+    color: #f97316;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.testimonial-card>p {
+    color: var(--text);
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.testimonial-card h4 {
+    color: var(--heading-color);
+}
+
+/* =====================================
+   FINAL CALL TO ACTION
+===================================== */
+
+.cta-section {
+    background-color: #14532d;
+    padding: 80px 8%;
+    text-align: center;
+    color: white;
+}
+
+.cta-section h2 {
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    color: #e5e7eb;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+[data-theme="dark"] .why-section,
+[data-theme="dark"] .testimonial-section {
+    --section-background: #111827;
+}
+
+[data-theme="dark"] .hours-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+}
+
+[data-theme="dark"] .hours-card p {
+    color: var(--text);
+    border-bottom-color: var(--border);
+}
+
+/* Keep hero and CTA readable in dark mode */
+
+[data-theme="dark"] .hero-section,
+[data-theme="dark"] .cta-section {
+    background-color: #0b2418;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) {
+    .hero-section {
+        padding: 60px 5%;
+        gap: 30px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .featured-grid,
+    .why-grid,
+    .testimonial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hours-section {
+        padding: 65px 5%;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 650px) {
+    .hero-section {
+        flex-direction: column;
+        padding: 55px 6%;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .featured-section,
+    .why-section,
+    .testimonial-section {
+        padding: 65px 6%;
+    }
+
+    .featured-grid,
+    .why-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card img {
+        height: 240px;
+    }
+
+    .hours-section {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 65px 6%;
+    }
+
+    .hours-card {
+        max-width: 100%;
+        padding: 22px;
+    }
+
+    .hours-card p {
+        font-size: 13px;
+    }
+
+    .cta-section {
+        padding: 65px 6%;
+    }
+}
