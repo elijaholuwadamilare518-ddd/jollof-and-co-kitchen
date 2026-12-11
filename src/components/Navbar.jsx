@@ -1,5 +1,5 @@
 
-
+import { Link } from "react-router-dom";
 
 import "../assets/css/Navbar.css"
 import { useState, useEffect } from "react";
@@ -29,10 +29,10 @@ function Navbar() {
 
             {/* Navigation Links */}
             <ul className="navbar-links">
-                <li><a href="/Home">Home</a></li>
-                <li><a href="/Menu">Menu</a></li>
-                <li><a href="/About">About</a></li>
-                <li><a href="/Contact">Contact</a></li>
+                <Link to="/">Home</Link>
+                <Link to="/menu">Menu</Link>
+                <Link to="/about">About</Link>
+                <Link to="/contact">Contact</Link>
             </ul>
 
             {/* Order Button */}
