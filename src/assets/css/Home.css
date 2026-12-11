@@ -90,7 +90,7 @@
     max-width: 500px;
     color: #f3f4f6;
     margin-bottom: 30px;
-    font-family: Lucida gular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    font-family: 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .hero-buttons {
@@ -166,7 +166,7 @@
     color: var(--heading-color);
     font-size: clamp(28px, 4vw, 40px);
     margin: 12px 0;
-    font-family: times new roman', times, serif;
+    
 }
 
 .section-heading>span {
