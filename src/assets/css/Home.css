@@ -7,7 +7,7 @@
     overflow: hidden;
     background-color: var(--background);
     color: var(--text);
-    font-family: "Inter", sans-serif;
+    font-family: tahoma;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -75,7 +75,7 @@
 .hero-content h1 {
     color: #fff7ed;
     font-size: clamp(38px, 5vw, 64px);
-    font-family: "Playfair Display", serif;
+    font-family: "Asap Sharp", sans-serif;
     line-height: 1.15;
     margin-bottom: 22px;
 }
@@ -90,7 +90,7 @@
     max-width: 500px;
     color: #f3f4f6;
     margin-bottom: 30px;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: Lucida Sans', 'Lucida Sa'ns Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
 
 .hero-buttons {
@@ -164,7 +164,7 @@
 .section-heading h2,
 .hours-section h2 {
     color: var(--heading-color);
-    font-family: "Playfair Display", serif;
+    font-family:cursive;
     font-size: clamp(28px, 4vw, 40px);
     margin: 12px 0;
 }

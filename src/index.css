@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
 
 /* LIGHT MODE */
 :root {
@@ -13,9 +13,8 @@
   --code-bg: #f4f3ec;
   --shadow: rgba(0, 0, 0, 0.1) 0 10px 15px -3px;
 
-  --sans: "Inter", sans-serif;
-  --heading-font: "Playfair Display", serif;
-  --mono: ui-monospace, Consolas, monospace;
+--sans: "Poppins", sans-serif;
+  --heading-font: "Oswald", sans-serif;
 }
 
 /* DARK MODE */

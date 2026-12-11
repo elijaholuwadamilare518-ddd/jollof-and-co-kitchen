@@ -51,6 +51,7 @@
     font-size: clamp(36px, 5vw, 58px);
     line-height: 1.15;
     margin-bottom: 20px;
+    font-family: "Asap Sharp", sans-serif;
 }
 
 .about-hero h1 span {
@@ -61,6 +62,7 @@
     font-size: 17px;
     line-height: 1.8;
     color: #F3F4F6;
+    font-family: cursive;
 }
 
 /* =====================================
@@ -75,6 +77,7 @@
     max-width: 1200px;
     margin: auto;
     padding: 90px 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
 }
 
 .story-image img {

@@ -39,11 +39,12 @@
     font-weight: 800;
     letter-spacing: 3px;
     margin-bottom: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 .menu-hero h1 {
     color: #fff7ed;
-    font-family: "Playfair Display", serif;
+    font-family: "Asap Sharp", sans-serif;
     font-size: clamp(36px, 5vw, 58px);
     margin-bottom: 18px;
 }
@@ -56,6 +57,7 @@
     color: #e5e7eb;
     font-size: 16px;
     line-height: 1.8;
+    font-family: cursive;
 }
 
 /* =====================================
@@ -79,13 +81,16 @@
     font-size: 13px;
     font-weight: 800;
     letter-spacing: 2px;
+    
 }
 
 .menu-heading h2 {
     color: var(--heading-color);
-    font-family: "Playfair Display", serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: clamp(27px, 4vw, 38px);
     margin-top: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
 }
 
 .menu-heading>span {
